@@ -1,10 +1,4 @@
 
-# File Manager Software
+# University Life Android Game
 
-This File Manager software provides a convenient way for the end users to work with file systems and perform various operations on files and folders such as create, edit, rename, copy, delete, compare folders and some other special features. While Windows Explorer provides a fair amount of simple file management activities, Our File Manager gives you faster and easier management of files and folders on your PC.
-
-### Special features
-
-* File Manager can handle two directory at a same time.
-* Copy files or folders which have same name to a given directory.
-* Delete all files or folders which have same name from a given directory etc.
+This is an android game to demonstrate the university academic life. This is based on the Sri Lankan university structure. There are 8 levels which are corresponding to semesters. Student should collect 114 credits without exceeding 12 cumulative credits throughout all semesters. Then student will win the game. In a semester, student may have to face different challenges to get marks through assignments, course works, quizzes, tutorials and labs. As the exam of a semester, there is a final challenge for each and every semester.  
